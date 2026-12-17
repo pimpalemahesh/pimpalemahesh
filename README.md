@@ -1,6 +1,6 @@
 # Hi, I'm Mahesh Pimpale 👋
 
-### Embedded Systems Engineer | Firmware Development | Connected Devices
+### Software Engineer
 
 I enjoy building reliable embedded systems, developing platform frameworks, and creating tools that simplify software development.
 
